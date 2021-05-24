@@ -12,6 +12,13 @@ Per creare ed allenare il modello abbiamo utilizzato Teachable Machines.
 
 <img src="https://github.com/Bagnis-Gabriele/smistatore_rifiuti/blob/main/img/Screenshot%202021-05-24%20at%2008.25.23.png?raw=true" alt="Project Steps" width=100%/>
 
+### Che cos'è?
+
+Teachable Machine è una web app che ci permette con un interfaccia grafica di creare un modello e allenarlo.
+
+<img src="https://github.com/Bagnis-Gabriele/smistatore_rifiuti/blob/main/img/Screenshot%202021-05-24%20at%2008.25.35.png?raw=true?raw=true" alt="Project Steps" width=100%/>
+
+
 
 
 
