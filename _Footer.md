@@ -12,14 +12,25 @@ Per creare ed allenare il modello abbiamo utilizzato Teachable Machines.
 
 <img src="https://github.com/Bagnis-Gabriele/smistatore_rifiuti/blob/main/img/Screenshot%202021-05-24%20at%2008.25.23.png?raw=true" alt="Project Steps" width=100%/>
 
-### Che cos'è?
+## Che cos'è?
 
-Teachable Machine è una web app che ci permette con un interfaccia grafica di creare un modello e allenarlo.
+Teachable Machine è una web app che ci permette con un interfaccia grafica di creare un modello, allenarlo ed infine esportarlo per implementarlo nella propria realtà.
 
 <img src="https://github.com/Bagnis-Gabriele/smistatore_rifiuti/blob/main/img/Screenshot%202021-05-24%20at%2008.25.35.png?raw=true?raw=true" alt="Project Steps" width=100%/>
 
+## Come funziona?
 
+### Step1: 
+Definire delle classi per gli oggetti (plastica, vetro,carta ecc...) che il modello dovrà identificare.
 
+<img src="https://github.com/Bagnis-Gabriele/smistatore_rifiuti/blob/main/img/Screenshot%202021-05-24%20at%2008.41.53.png?raw=true?raw=true" alt="Project Steps" width=100%/>
+
+Per ogni classe fornire un dataset di immagini cosicché il modello possa essere istruito ed allenato.
+
+### Step2:
+Impostare i parametri della fase di training. 
+
+<img src="https://github.com/Bagnis-Gabriele/smistatore_rifiuti/blob/main/img/Screenshot%202021-05-24%20at%2008.42.20.png?raw=true?raw=true?raw=true" alt="Project Steps" width=100%/>
 
 
 
