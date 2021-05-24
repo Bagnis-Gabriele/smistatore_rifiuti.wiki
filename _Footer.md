@@ -10,6 +10,8 @@ Come primo punto abbiamo configurato il Raspberry per poter eseguire correttamen
 Ci siamo procurati dei dataset di immagini per ogni materiale, così da poter istruire ed allenare il modello.
 Per creare ed allenare il modello abbiamo utilizzato Teachable Machines.
 
+![](img/Screenshot 2021-05-24 at 08.25.23.png)
+
 
 
 
