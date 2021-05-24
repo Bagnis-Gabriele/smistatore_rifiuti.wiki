@@ -35,5 +35,5 @@ Impostare i parametri della fase di training (epoche, batch size, learning rate)
 ### Step3: 
 Infine esportare il modello scritto in python con Tensorflow.
 
-<img src="https://github.com/Bagnis-Gabriele/smistatore_rifiuti/blob/main/img/Screenshot%202021-05-24%20at%2008.42.31.png?raw=true?raw=true?raw=true" alt="Project Steps" width=100%/>
+<img src="https://github.com/Bagnis-Gabriele/smistatore_rifiuti/blob/main/img/Screenshot%202021-05-24%20at%2008.42.31.png?raw=true?raw=true?raw=true" alt="Project Steps" width=50%/>
  
