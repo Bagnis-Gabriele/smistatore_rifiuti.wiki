@@ -37,6 +37,6 @@ Infine esportare il modello scritto in python con Tensorflow.
 
 <img src="https://github.com/Bagnis-Gabriele/smistatore_rifiuti/blob/main/img/Screenshot%202021-05-24%20at%2008.42.31.png?raw=true?raw=true?raw=true" alt="Project Steps" width=50%/>
  
-<img src="https://github.com/Bagnis-Gabriele/smistatore_rifiuti/blob/main/img/Screenshot%202021-05-24%20at%2009.13.26.png?raw=trueraw=true?raw=true?raw=true" alt="Project Steps" width=50%/>
+<img src="https://github.com/Bagnis-Gabriele/smistatore_rifiuti/blob/main/img/Screenshot%202021-05-24%20at%2009.13.26.png?raw=trueraw=true?raw=true?raw=true" alt="Project Steps" width=100%/>
 
-<img src="https://github.com/Bagnis-Gabriele/smistatore_rifiuti/blob/main/img/Screenshot%202021-05-24%20at%2009.11.31.png?raw=true?raw=trueraw=true?raw=true?raw=true" alt="Project Steps" width=50%/>
+<img src="https://github.com/Bagnis-Gabriele/smistatore_rifiuti/blob/main/img/Screenshot%202021-05-24%20at%2009.11.31.png?raw=true?raw=trueraw=true?raw=true?raw=true" alt="Project Steps" width=75%/>
