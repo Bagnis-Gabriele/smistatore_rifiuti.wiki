@@ -46,5 +46,5 @@ Infine esportare il modello scritto in python con Tensorflow.
 Attraverso la costruzione di 2 piccoli scivoli in legno contenenti un alloggiamento per i servomotori siamo riusciti a creare 2 canali diversi per estremità del nastro, ottenedo un totale di 4 vie diverse per lo smistamento dei rifiuti.
 <img src="https://github.com/Bagnis-Gabriele/smistatore_rifiuti/blob/main/img/WhatsApp%20Image%202021-05-25%20at%2008.42.50.jpeg?raw=true?raw=true?raw=trueraw=true?raw=true?raw=true" alt="Project Steps" width=100%/>
 I servomotori sono gestiti tramite Raspberry Pi con un programma apposito, che ottiene l'input dal programma di AI.
-<img src="https://github.com/Bagnis-Gabriele/smistatore_rifiuti/blob/main/img/WhatsApp%20Image%202021-05-25%20at%2008.42.50.jpeg?raw=true?raw=true?raw=trueraw=true?raw=true?raw=true" alt="Project Steps" width=100%/>
+<img src="https://github.com/Bagnis-Gabriele/smistatore_rifiuti/blob/main/img/Screenshot%202021-05-25%20at%2009.00.15.png?raw=true?raw=true?raw=true?raw=trueraw=true?raw=true?raw=true" alt="Project Steps" width=100%/>
 
